@@ -1,0 +1,1090 @@
+/* Agent Profile Styling */
+.agent-profile {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.profile-section {
+    margin-bottom: 20px;
+}
+
+.profile-section h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 2px solid #e8f4f8;
+    padding-bottom: 6px;
+}
+
+.profile-section h5 i {
+    color: #3498db;
+    font-size: 16px;
+}
+
+.profile-details {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.profile-item {
+    font-size: 14px;
+    color: #34495e;
+    line-height: 1.4;
+}
+
+.profile-item strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+.personality {
+    font-size: 14px;
+    color: #34495e;
+    line-height: 1.5;
+    margin-bottom: 0;
+    font-style: italic;
+    padding: 8px 12px;
+    background: rgba(52, 152, 219, 0.05);
+    border-left: 3px solid #3498db;
+    border-radius: 0 4px 4px 0;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills-list li {
+    font-size: 14px;
+    color: #34495e;
+    padding: 4px 0 4px 20px;
+    position: relative;
+    line-height: 1.4;
+}
+
+.skills-list li:before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #3498db;
+    font-weight: bold;
+}
+
+.team-card-content .designation {
+    font-size: 14px;
+    color: #7f8c8d;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+/* General Section Styling */
+.service-section {
+    padding: 100px 0;
+}
+
+.service-section:nth-child(even) {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.section-heading h2 {
+    font-size: 2.75rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+}
+
+.section-heading p {
+    font-size: 1.2rem;
+    color: #5a6c7d;
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+/* Hero Section */
+.service-hero {
+    background: linear-gradient(135deg, rgba(0, 30, 60, 0.8) 0%, rgba(0, 0, 0, 0.6) 100%), url('/assets/images/service/os-base-hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+    background-attachment: fixed;
+    color: #fff;
+    padding: 140px 0;
+    text-align: center;
+    position: relative;
+}
+
+.service-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(ellipse at center, transparent 0%, rgba(0, 0, 0, 0.1) 100%);
+    pointer-events: none;
+}
+
+.service-hero .container {
+    position: relative;
+    z-index: 0;
+}
+
+.service-hero h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+    margin-bottom: 30px;
+    color:#fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.service-hero p {
+    font-size: 1.3rem;
+    max-width: 850px;
+    margin: 0 auto;
+    opacity: 0.95;
+    line-height: 1.7;
+    font-weight: 300;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Core Advantages Section */
+.advantage-card {
+    background: #fff;
+    border: none;
+    border-radius: 16px;
+    padding: 45px 35px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    position: relative;
+    overflow: hidden;
+}
+
+.advantage-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+}
+
+.advantage-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(0, 123, 255, 0.15);
+}
+
+.advantage-card:hover::before {
+    transform: scaleX(1);
+}
+
+.advantage-card .icon {
+    font-size: 3.2rem;
+    background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 25px;
+    transition: transform 0.3s ease;
+}
+
+.advantage-card:hover .icon {
+    transform: scale(1.1);
+}
+
+.advantage-card h4 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+    letter-spacing: -0.01em;
+}
+
+.advantage-card p {
+    color: #5a6c7d;
+    font-size: 1rem;
+    line-height: 1.65;
+    font-weight: 400;
+}
+
+/* Rich Features Section */
+.feature-item {
+    margin-bottom: 100px;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.feature-item:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.feature-item:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.feature-item:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+.feature-item:last-child {
+    margin-bottom: 0;
+}
+
+.feature-item .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.feature-item-container {
+    display: flex;
+    align-items: center;
+}
+
+.feature-text-container {
+    display: flex;
+    align-items: center;
+}
+
+.feature-image-container {
+    margin-bottom: 30px;
+}
+
+.feature-item .feature-text {
+    padding: 20px;
+}
+
+.feature-item .feature-text h3 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #1a1a1a;
+    letter-spacing: -0.02em;
+    line-height: 1.3;
+}
+
+.feature-item .feature-text p {
+    font-size: 1.15rem;
+    line-height: 1.75;
+    color: #4a5568;
+    font-weight: 400;
+}
+
+.feature-item .feature-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.feature-item .feature-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+    transition: transform 0.5s ease;
+}
+
+.feature-item .feature-image:hover img {
+    transform: scale(1.05);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 991.98px) {
+    .service-hero {
+        padding: 100px 0;
+        background-attachment: scroll;
+    }
+    
+    .service-hero h1 {
+        font-size: 2.8rem;
+    }
+    
+    .service-hero p {
+        font-size: 1.1rem;
+    }
+    
+    .section-heading h2 {
+        font-size: 2.2rem;
+    }
+    
+    .advantage-card {
+        margin-bottom: 30px;
+    }
+    
+    .feature-item {
+        margin-bottom: 60px;
+    }
+    
+    .feature-item .row {
+        flex-direction: column;
+    }
+    
+    .feature-image-container,
+    .feature-text-container {
+        width: 100%;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+    
+    .feature-item .feature-image-container {
+        margin-bottom: 30px;
+        order: 1 !important;
+    }
+    
+    .feature-item .feature-text-container {
+        order: 2 !important;
+        text-align: center;
+    }
+    
+    .feature-item .feature-text {
+        padding: 0 20px;
+    }
+    
+    .feature-item .feature-text h3 {
+        font-size: 1.8rem;
+    }
+    
+    .feature-item .feature-text p {
+        font-size: 1.05rem;
+    }
+}
+
+/* Additional Professional Touches */
+.container {
+    max-width: 1200px;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Typography improvements */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Focus states for accessibility */
+.advantage-card:focus,
+.feature-item:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Performance optimizations */
+.advantage-card,
+.feature-item .feature-image img {
+    will-change: transform;
+}
+
+/* Additional hover effects for better UX */
+.section-heading h2 {
+    position: relative;
+}
+
+.section-heading h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+    border-radius: 2px;
+}
+
+/* Voice Page Specific Styles */
+.voice-hero-bg {
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.voice-hero-overlay {
+    background: linear-gradient(135deg, rgba(0, 30, 60, 0.85) 0%, rgba(0, 0, 0, 0.7) 100%);
+    padding: 80px 0;
+}
+
+.voice-hero-content {
+    padding: 30px;
+}
+
+.voice-hero-badges {
+    margin-top: 20px;
+}
+
+/* Timeline Layout Styles */
+.timeline-container {
+    position: relative;
+    padding: 40px 0;
+}
+
+.timeline {
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 3px;
+    background: #e9ecef;
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 50px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 50%;
+    top: 20px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+}
+
+.timeline-content {
+    width: 45%;
+    margin-left: auto;
+    margin-right: 0;
+    background: #fff;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+@media (max-width: 767.98px) {
+    .timeline::before {
+        left: 20px;
+    }
+    
+    .timeline-dot {
+        left: 20px;
+    }
+    
+    .timeline-content {
+        width: calc(100% - 60px);
+        margin-left: 60px;
+        margin-right: 0;
+    }
+    
+    .timeline-item:nth-child(even) .timeline-content {
+        margin-left: 60px;
+        margin-right: 0;
+    }
+}
+
+/* NLP Page Specific Styles */
+.nlp-service-section {
+    padding: 80px 0;
+}
+
+/* NLP Intro Area */
+.nlp-intro-area {
+    position: relative;
+}
+
+.section-tag .badge {
+    margin-right: 8px;
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    border-radius: 30px;
+}
+
+.nlp-intro-image {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.floating-badge {
+    position: absolute;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    padding: 12px 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.floating-badge.top-right {
+    top: 20px;
+    right: 20px;
+}
+
+.floating-badge.bottom-left {
+    bottom: 20px;
+    left: 20px;
+}
+
+.badge-content {
+    text-align: center;
+}
+
+.badge-number {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #007bff;
+    line-height: 1.2;
+}
+
+.badge-text {
+    display: block;
+    font-size: 0.85rem;
+    color: #495057;
+}
+
+/* NLP Features Area */
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.section-line {
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(90deg, #007bff 0%, #0056b3 100%);
+    margin: 0 auto 20px;
+    border-radius: 2px;
+}
+
+.section-description {
+    font-size: 1.1rem;
+    color: #5a6c7d;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.nlp-feature-card {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+}
+
+.nlp-feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.feature-content {
+    flex: 1;
+}
+
+.feature-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.feature-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #5a6c7d;
+    margin-bottom: 20px;
+}
+
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feature-list li {
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.feature-list li i {
+    color: #28a745;
+    margin-right: 10px;
+}
+
+.feature-image {
+    margin-top: 20px;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* NLP Architecture Area */
+.diagram-wrapper {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.diagram-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 30px;
+}
+
+.overlay-content {
+    color: #fff;
+}
+
+.overlay-content h4 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.overlay-content p {
+    font-size: 1.1rem;
+    font-weight: 400;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.tech-detail-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+}
+
+.tech-detail-card .card-header {
+    background: #f8f9fa;
+    padding: 15px 20px;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.tech-detail-card .card-header h4 {
+    margin: 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.tech-detail-card .card-body {
+    padding: 20px;
+}
+
+.tech-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tech-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid #f1f1f1;
+    display: flex;
+    align-items: center;
+}
+
+.tech-list li:last-child {
+    border-bottom: none;
+}
+
+.tech-list li i {
+    color: #007bff;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+/* NLP Applications Area */
+.application-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.application-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.application-card:hover .card-image img {
+    transform: scale(1.1);
+}
+
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.7) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.application-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.overlay-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #007bff;
+    transform: scale(0);
+    transition: transform 0.3s ease 0.1s;
+}
+
+.application-card:hover .overlay-icon {
+    transform: scale(1);
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h4 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #1a1a1a;
+}
+
+.card-content p {
+    font-size: 0.95rem;
+    color: #5a6c7d;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* NLP Performance Area */
+.performance-metrics .row {
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.performance-metrics [class*="col-"] {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.metric-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 25px 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+}
+
+.metric-icon {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.metric-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+    margin-bottom: 5px;
+}
+
+.metric-label {
+    font-size: 0.9rem;
+    color: #5a6c7d;
+}
+
+/* NLP Contact Area */
+.contact-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.contact-card h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #1a1a1a;
+}
+
+.contact-card p {
+    font-size: 1.1rem;
+    color: #5a6c7d;
+    margin-bottom: 25px;
+}
+
+/* LLM Page Specific Styles */
+.feature-item .feature-image img {
+    max-width: 500px; /* 固定图片的最大宽度 */
+    width: 100%;      /* 宽度自适应，但不超过 max-width */
+    height: auto;     /* 高度自动，保持原始比例 */
+    display: block;
+    margin: 20px auto; /* 上下边距和水平居中 */
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure proper spacing between feature items */
+.feature-item {
+    display: flex; /* Ensure flex layout for alignment */
+    margin-bottom: 60px;
+    align-items: center;
+}
+
+.feature-item:last-child {
+    margin-bottom: 0;
+}
+
+.contact-info {
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-item i {
+    width: 40px;
+    height: 40px;
+    background: #007bff;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+}
+
+.contact-item span {
+    font-size: 1.1rem;
+    color: #1a1a1a;
+}
+
+/* Sidebar Floating Menu */
+.service-sidebar-floating {
+    position: fixed;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 100;
+    background: #fff;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    padding: 15px 5px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.sidebar-menu li:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-menu li a {
+    display: block;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 50%;
+    color: #5a6c7d;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.sidebar-menu li.active a,
+.sidebar-menu li a:hover {
+    background: #007bff;
+    color: #fff;
+}
+
+.sidebar-menu li a::before {
+    content: attr(href);
+    position: absolute;
+    right: 100%;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #1a1a1a;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-right: 10px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu li a:hover::before {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Responsive Styles for NLP Page */
+@media (max-width: 991.98px) {
+    .nlp-intro-area {
+        text-align: center;
+    }
+    
+    .section-tag {
+        justify-content: center;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    
+    .section-tag .badge {
+        margin-bottom: 10px;
+    }
+    
+    .btn-group {
+        justify-content: center;
+    }
+    
+    .nlp-intro-image {
+        margin-top: 40px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .service-sidebar-floating {
+        display: none;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .nlp-feature-card {
+        padding: 20px;
+    }
+    
+    .feature-icon {
+        font-size: 2rem;
+    }
+    
+    .feature-title {
+        font-size: 1.2rem;
+    }
+    
+    .diagram-overlay {
+        padding: 15px;
+    }
+    
+    .overlay-content h4 {
+        font-size: 1.4rem;
+    }
+    
+    .overlay-content p {
+        font-size: 0.9rem;
+    }
+    
+    .contact-card {
+        padding: 25px;
+    }
+}
